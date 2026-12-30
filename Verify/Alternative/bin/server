@@ -1,0 +1,4 @@
+require_relative '../config/environment'
+require 'rackup'
+require 'rackup/handler/webrick'
+Rackup::Handler::WEBrick.run(Rails.application, Host: '127.0.0.1', Port: Integer(ENV.fetch('PORT',4295)), AccessLog: [], Logger: WEBrick::Log.new($stderr, WEBrick::Log::WARN))

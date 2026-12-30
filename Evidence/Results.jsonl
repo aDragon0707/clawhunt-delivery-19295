@@ -1,0 +1,11 @@
+{"event": "passed", "order": "19295", "variant": "starter", "case": "original", "details": [{"readBaseline": true, "fullVerifierRejected": true}]}
+{"event": "passed", "order": "19295", "variant": "reference", "case": "original", "details": [{"httpChecks": 17, "timeout": 6000, "rails": "7.2.4", "ruby": "3.3.14", "adapter": "2.12.0", "sqlite": "3.55.0"}]}
+{"event": "passed", "order": "19295", "variant": "reference", "case": "csrf", "details": [{"csrf": "missing", "status": 422}, {"csrf": "invalid", "status": 422}]}
+{"event": "passed", "order": "19295", "variant": "reference", "case": "same_lot", "details": [{"status": [200, 409], "overlap_ms": 264}, {"replay": 409}, {"replay": 409}]}
+{"event": "passed", "order": "19295", "variant": "reference", "case": "lock_short", "details": [{"busy_ms": 463, "status": 200, "configured_timeout_ms": 6000, "held_past_limit": false}]}
+{"event": "passed", "order": "19295", "variant": "reference", "case": "lock_timeout", "details": [{"busy_ms": 6029, "status": 503, "configured_timeout_ms": 6000, "held_past_limit": true}, {"retry": 200}]}
+{"event": "passed", "order": "19295", "variant": "alternate", "case": "original", "details": [{"httpChecks": 17, "timeout": 6000, "rails": "7.2.4", "ruby": "3.3.14", "adapter": "2.12.0", "sqlite": "3.55.0"}]}
+{"event": "passed", "order": "19295", "variant": "alternate", "case": "csrf", "details": [{"csrf": "missing", "status": 422}, {"csrf": "invalid", "status": 422}]}
+{"event": "passed", "order": "19295", "variant": "alternate", "case": "same_lot", "details": [{"status": [200, 409], "overlap_ms": 269}, {"replay": 409}, {"replay": 409}]}
+{"event": "passed", "order": "19295", "variant": "alternate", "case": "lock_short", "details": [{"busy_ms": 451, "status": 200, "configured_timeout_ms": 6000, "held_past_limit": false}]}
+{"event": "passed", "order": "19295", "variant": "alternate", "case": "lock_timeout", "details": [{"busy_ms": 6024, "status": 503, "configured_timeout_ms": 6000, "held_past_limit": true}, {"retry": 200}]}

@@ -1,0 +1,11 @@
+*.sqlite3
+*.sqlite3-*
+*.log
+.env
+.env.*
+config/master.key
+/tmp/
+/log/
+/vendor/bundle/
+__pycache__/
+*.pyc

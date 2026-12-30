@@ -1,0 +1,9 @@
+fixture valid exit=0
+92 checks passed
+INFO client request interval overlap: 62.0ms
+fixture audit-checked exit=1
+PASS exact two percent: exact full lot snapshots
+AssertionError: exact two percent: exact ordered audit records
+fixture audit-faults exit=1
+PASS exact two percent: exact full lot snapshots
+AssertionError: exact two percent: exact ordered audit records

@@ -1,0 +1,12 @@
+development:
+  adapter: sqlite3
+  default_transaction_mode: immediate
+  database: storage/local.sqlite3
+  pool: 4
+  timeout: 6000
+test:
+  adapter: sqlite3
+  default_transaction_mode: immediate
+  database: storage/test.sqlite3
+  pool: 4
+  timeout: 6000

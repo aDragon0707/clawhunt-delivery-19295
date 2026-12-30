@@ -1,0 +1,52 @@
+# Locked dependencies
+
+Ruby 3.3.14 (Ruby License / BSD-2-Clause) https://www.ruby-lang.org/en/about/license.txt
+No Ruby or gem distribution included. Exact dependency metadata follows, gathered from installed gem specifications. Obtain notices and source at the version links. Rails components use MIT.
+
+- [actionpack 7.2.4](https://rubygems.org/gems/actionpack/versions/7.2.4) · MIT
+- [actionview 7.2.4](https://rubygems.org/gems/actionview/versions/7.2.4) · MIT
+- [activemodel 7.2.4](https://rubygems.org/gems/activemodel/versions/7.2.4) · MIT
+- [activerecord 7.2.4](https://rubygems.org/gems/activerecord/versions/7.2.4) · MIT
+- [activesupport 7.2.4](https://rubygems.org/gems/activesupport/versions/7.2.4) · MIT
+- [base64 0.2.0](https://rubygems.org/gems/base64/versions/0.2.0) · Ruby / BSD-2-Clause
+- [benchmark 0.5.0](https://rubygems.org/gems/benchmark/versions/0.5.0) · Ruby / BSD-2-Clause
+- [bigdecimal 3.1.5](https://rubygems.org/gems/bigdecimal/versions/3.1.5) · Ruby / BSD-2-Clause
+- [builder 3.3.0](https://rubygems.org/gems/builder/versions/3.3.0) · MIT
+- [cgi 0.4.2](https://rubygems.org/gems/cgi/versions/0.4.2) · Ruby / BSD-2-Clause
+- [concurrent-ruby 1.3.8](https://rubygems.org/gems/concurrent-ruby/versions/1.3.8) · MIT
+- [connection_pool 2.5.5](https://rubygems.org/gems/connection_pool/versions/2.5.5) · MIT
+- [crass 1.0.10](https://rubygems.org/gems/crass/versions/1.0.10) · MIT
+- [date 3.3.4](https://rubygems.org/gems/date/versions/3.3.4) · Ruby / BSD-2-Clause
+- [drb 2.3.2](https://rubygems.org/gems/drb/versions/2.3.2) · Ruby / BSD-2-Clause
+- [erb 4.0.3.1](https://rubygems.org/gems/erb/versions/4.0.3.1) · Ruby / BSD-2-Clause
+- [erubi 1.13.1](https://rubygems.org/gems/erubi/versions/1.13.1) · MIT
+- [i18n 1.15.2](https://rubygems.org/gems/i18n/versions/1.15.2) · MIT
+- [io-console 0.7.1](https://rubygems.org/gems/io-console/versions/0.7.1) · Ruby / BSD-2-Clause
+- [irb 1.13.1](https://rubygems.org/gems/irb/versions/1.13.1) · Ruby / BSD-2-Clause
+- [logger 1.7.0](https://rubygems.org/gems/logger/versions/1.7.0) · Ruby / BSD-2-Clause
+- [loofah 2.25.3](https://rubygems.org/gems/loofah/versions/2.25.3) · MIT
+- [minitest 5.27.0](https://rubygems.org/gems/minitest/versions/5.27.0) · MIT
+- [nokogiri 1.20.0](https://rubygems.org/gems/nokogiri/versions/1.20.0) · MIT
+- [psych 5.1.2](https://rubygems.org/gems/psych/versions/5.1.2) · MIT
+- [racc 1.7.3](https://rubygems.org/gems/racc/versions/1.7.3) · Ruby / BSD-2-Clause
+- [rack 3.2.9](https://rubygems.org/gems/rack/versions/3.2.9) · MIT
+- [rack-session 2.1.2](https://rubygems.org/gems/rack-session/versions/2.1.2) · MIT
+- [rack-test 2.3.0](https://rubygems.org/gems/rack-test/versions/2.3.0) · MIT
+- [rackup 2.3.1](https://rubygems.org/gems/rackup/versions/2.3.1) · MIT
+- [rails-dom-testing 2.3.0](https://rubygems.org/gems/rails-dom-testing/versions/2.3.0) · MIT
+- [rails-html-sanitizer 1.7.2](https://rubygems.org/gems/rails-html-sanitizer/versions/1.7.2) · MIT
+- [railties 7.2.4](https://rubygems.org/gems/railties/versions/7.2.4) · MIT
+- [rake 13.4.2](https://rubygems.org/gems/rake/versions/13.4.2) · MIT
+- [rdoc 6.6.3.1](https://rubygems.org/gems/rdoc/versions/6.6.3.1) · Ruby
+- [reline 0.7.0](https://rubygems.org/gems/reline/versions/0.7.0) · Ruby
+- [securerandom 0.4.1](https://rubygems.org/gems/securerandom/versions/0.4.1) · Ruby / BSD-2-Clause
+- [sqlite3 2.12.0](https://rubygems.org/gems/sqlite3/versions/2.12.0) · BSD-3-Clause
+- [stringio 3.1.1](https://rubygems.org/gems/stringio/versions/3.1.1) · Ruby / BSD-2-Clause
+- [thor 1.5.0](https://rubygems.org/gems/thor/versions/1.5.0) · MIT
+- [timeout 0.6.1](https://rubygems.org/gems/timeout/versions/0.6.1) · Ruby / BSD-2-Clause
+- [tsort 0.2.0](https://rubygems.org/gems/tsort/versions/0.2.0) · Ruby / BSD-2-Clause
+- [tzinfo 2.0.6](https://rubygems.org/gems/tzinfo/versions/2.0.6) · MIT
+- [tzinfo-data 1.2026.6](https://rubygems.org/gems/tzinfo-data/versions/1.2026.6) · MIT
+- [useragent 0.16.11](https://rubygems.org/gems/useragent/versions/0.16.11) · MIT
+- [webrick 1.9.2](https://rubygems.org/gems/webrick/versions/1.9.2) · Ruby / BSD-2-Clause
+- [zeitwerk 2.8.4](https://rubygems.org/gems/zeitwerk/versions/2.8.4) · MIT

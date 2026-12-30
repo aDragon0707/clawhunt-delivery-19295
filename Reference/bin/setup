@@ -1,0 +1,4 @@
+require_relative '../config/environment'
+ActiveRecord::MigrationContext.new([Rails.root.join("db/migrate").to_s]).migrate
+load Rails.root.join('db/seeds.rb')
+puts "Seeded synthetic data"

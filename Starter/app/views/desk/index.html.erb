@@ -1,0 +1,8 @@
+<h1>来料抽样质检</h1><p>按批次登记样本与不良数，系统自动判定是否放行。合格上限为 2%。</p>
+<section><article><span>待抽样批次</span><b><%= Lot.where(state:'pending').count %></b><em>批次</em></article>
+<article><span>本期来料总数</span><b><%= number_with_delimiter(Lot.sum(:quantity)) %></b><em>件</em></article>
+<article><span>已放行</span><b><%= Lot.where(state:'pass').count %></b></article><article><span>隔离复查</span><b><%= Lot.where(state:'hold').count %></b></article></section>
+<div class="panel"><nav><h2>检验队列</h2><%= form_with url:root_path,method: :get do |f| %><%= f.select :state,[['全部状态',''],['待抽样','pending'],['已放行','pass'],['隔离复查','hold']],selected:params[:state] %><%= f.text_field :code,value:params[:code],placeholder:'批次号',size:10 %><%= f.submit '筛选' %><%= link_to '重置',root_path %><% end %></nav>
+<table><thead><tr><th>来料批次</th><th>品名</th><th>来料数</th><th>最少样本</th><th>状态</th><th>实检数 / 不良数</th></tr></thead>
+<tbody><% @lots.each do |lot| %><tr><td><strong><%= lot.code %></strong></td><td><%= lot.product %></td><td><%= lot.quantity %></td><td><%= lot.quota %></td><td><mark class="<%= 'bad' if lot.state=='hold' %>"><%= {'pending'=>'待抽样','pass'=>'已放行','hold'=>'隔离复查'}[lot.state] %></mark></td><td><%= lot.checked || '—' %> / <%= lot.faults || '—' %></td></tr><% end %></tbody></table></div>
+<p>待实现 · 见题面及业务规则</p>
